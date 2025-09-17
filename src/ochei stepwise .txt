@@ -1,0 +1,9 @@
+-- first create navbar
+-- landing page
+-- marque
+-- about page
+-- playfull
+-- cards section
+-- cards
+-- ready to start
+-- footer
